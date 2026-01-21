@@ -3,12 +3,121 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Night Owl Academic Planner</title>
+    <title>Student Resource Download | WGU Portal</title>
+    <style>
+        :root {
+            --wgu-blue: #002f51; /* Deep Night Owl Blue */
+            --wgu-sage: #91a84b; /* WGU Accent Green */
+            --wgu-gold: #f0b323;
+            --light-gray: #f4f7f9;
+            --white: #ffffff;
+        }
 
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--light-gray);
+            background-image: radial-gradient(circle at 10% 20%, rgba(0, 47, 81, 0.03) 0%, transparent 90%);
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: var(--wgu-blue);
+        }
+
+        .container {
+            text-align: center;
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 500px;
+            width: 90%;
+            border-top: 6px solid var(--wgu-blue);
+        }
+
+        .logo-placeholder {
+            font-weight: 800;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            margin-bottom: 1.5rem;
+            color: var(--wgu-blue);
+        }
+
+        h1 {
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        p {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 2.5rem;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background-color: var(--wgu-sage);
+            color: var(--white);
+            padding: 18px 40px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(145, 168, 75, 0.3);
+            border: none;
+            cursor: pointer;
+        }
+
+        .download-btn:hover {
+            background-color: #7d923e;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(145, 168, 75, 0.4);
+        }
+
+        .download-btn:active {
+            transform: translateY(0);
+        }
+
+        footer {
+            margin-top: 2rem;
+            font-size: 0.85rem;
+            color: #888;
+        }
+
+        .tagline {
+            color: var(--wgu-sage);
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+        }
+    </style>
 </head>
 <body>
-    <!-- Your content goes here -->
-    <h1>Night Owl Academic Planner</h1>
+
+    <div class="container">
+        <div class="tagline">Western Governors University</div>
+        <div class="logo-placeholder">WGU <span style="font-weight: 300;">RESOURCES</span></div>
+        
+        <h1>Ready to start?</h1>
+        <p>Download your personalized study guide and degree plan materials below. Ensure you are logged into your student portal to access restricted content.</p>
+        
+        <a href="#" class="download-btn">Download Resource Pack</a>
+    </div>
+
+    <footer>
+        &copy; 2024 Western Governors University. All rights reserved.
+    </footer>
 
 </body>
 </html>
